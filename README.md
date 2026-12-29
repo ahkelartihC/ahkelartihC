@@ -1,4 +1,4 @@
-I'm trynna be active on this platform by deploying stuff. I've been coding on my laptop, but now I want a proper, organized *home* for all of it. Bonus motivation: People in tech care about GitHub presence for some reason, so lemme try turning these blocks green with my work.
+I'm trynna be active on this platform by deploying stuff. I've been coding on my laptop, but now I want a proper, organized *home* for all of it. Bonus motivation: People in tech care about GitHub presence for some reason, so I'm just gonna try turning these blocks green with my work.
 
 
 ### Ultimate Goal: Transition into Healthcare and focus on research that +vely impacts people's lives. 
